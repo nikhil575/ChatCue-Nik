@@ -32,7 +32,7 @@ export const CtaBanner: React.FC = () => {
               className="inline-flex items-center justify-center gap-3 px-8 py-4 text-lg font-extrabold text-black bg-[#53FC18] hover:bg-[#70FF3F] rounded-xl transition-all duration-200 shadow-[0_0_30px_rgba(83,252,24,0.4)] hover:shadow-[0_0_40px_rgba(83,252,24,0.65)] hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap"
             >
               <Chrome className="w-5 h-5 stroke-[2.5]" />
-              <span>Add to Chrome, it's free</span>
+              <span>Add to Chrome</span>
               <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
             </a>
           </div>

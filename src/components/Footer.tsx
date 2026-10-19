@@ -1,7 +1,7 @@
 import React from 'react';
 import { ChatCueLogo } from './ChatCueLogo';
-import { CHROME_STORE_URL, PRIVACY_URL, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../constants';
-import { Chrome, Instagram } from 'lucide-react';
+import { CHROME_STORE_URL, PRIVACY_URL, INSTAGRAM_URL, INSTAGRAM_HANDLE, LINKEDIN_URL } from '../constants';
+import { Chrome, Instagram, Linkedin } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -40,6 +40,15 @@ export const Footer: React.FC = () => {
           >
             <Instagram className="w-3.5 h-3.5" />
             <span>Instagram</span>
+          </a>
+          <a
+            href={LINKEDIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#53FC18] transition-colors flex items-center gap-1"
+          >
+            <Linkedin className="w-3.5 h-3.5" />
+            <span>LinkedIn</span>
           </a>
           <a
             href={CHROME_STORE_URL}

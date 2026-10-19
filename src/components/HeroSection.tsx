@@ -79,7 +79,7 @@ export const HeroSection: React.FC = () => {
             transition={{ duration: 0.4, delay: 0.1 }}
             className="text-base sm:text-lg text-neutral-300 max-w-2xl mx-auto leading-relaxed"
           >
-            ChatCue reads your YouTube, Kick or Twitch chat and shows what viewers keep asking for, their questions and their tips, all on one screen. Free Chrome extension. Works with Hinglish, English, Spanish, Portuguese and more.
+            ChatCue reads your live chat and shows what viewers keep asking for, their questions and tips, on one screen.
           </motion.p>
 
           {/* Supported platform & global language tags */}
@@ -137,7 +137,7 @@ export const HeroSection: React.FC = () => {
               className="inline-flex items-center justify-center gap-3 px-7 py-3.5 text-base font-extrabold text-black bg-[#53FC18] hover:bg-[#70FF3F] rounded-xl transition-all duration-200 shadow-[0_0_30px_rgba(83,252,24,0.4)] hover:shadow-[0_0_40px_rgba(83,252,24,0.65)] hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap"
             >
               <Chrome className="w-5 h-5 stroke-[2.5]" />
-              <span>Add to Chrome, it's free</span>
+              <span>Add to Chrome</span>
               <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
             </a>
 
@@ -157,11 +157,6 @@ export const HeroSection: React.FC = () => {
             <div className="flex items-center gap-1.5">
               <Shield className="w-3.5 h-3.5 text-[#53FC18]" />
               <span>Zero Setup · No API Keys</span>
-            </div>
-            <span aria-hidden="true" className="hidden sm:inline text-neutral-700">|</span>
-            <div className="flex items-center gap-1.5">
-              <Globe2 className="w-3.5 h-3.5 text-[#53FC18]" />
-              <span>Free, no account needed</span>
             </div>
           </div>
         </div>

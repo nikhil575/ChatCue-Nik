@@ -20,7 +20,7 @@ export const FoundingStreamer: React.FC = () => {
           </h2>
 
           <p className="text-sm sm:text-base text-neutral-300 max-w-xl mx-auto leading-relaxed">
-            ChatCue is new. We&apos;re onboarding our first streamers and building it with their feedback, free. Tell us what you want next.
+            ChatCue is new. We&apos;re onboarding our first streamers and building it with their feedback. Tell us what you want next.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -31,7 +31,7 @@ export const FoundingStreamer: React.FC = () => {
               className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-bold text-black bg-[#53FC18] hover:bg-[#70FF3F] rounded-xl transition-all duration-200 shadow-[0_0_25px_rgba(83,252,24,0.35)] hover:shadow-[0_0_35px_rgba(83,252,24,0.6)] hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap"
             >
               <Chrome className="w-4 h-4 stroke-[2.5]" />
-              <span>Add to Chrome (Free)</span>
+              <span>Add to Chrome</span>
               <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
             </a>
             <a

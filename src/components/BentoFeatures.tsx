@@ -102,7 +102,7 @@ export const BentoFeatures: React.FC = () => {
 
   const stop = STOPS[active];
   const frame = framing(stop.panel);
-  const move = { duration: reduceMotion ? 0 : 0.8, ease: [0.22, 1, 0.36, 1] };
+  const move = { duration: reduceMotion ? 0 : 0.8, ease: [0.22, 1, 0.36, 1] as const };
 
   return (
     <section id="features" className="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">

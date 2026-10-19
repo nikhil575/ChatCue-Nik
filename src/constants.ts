@@ -4,6 +4,7 @@ export const CHROME_STORE_URL =
 export const PRIVACY_URL = 'https://chatcue.nikhilpansheriya8.workers.dev/privacy';
 export const INSTAGRAM_URL = 'https://www.instagram.com/chatcue.si/';
 export const INSTAGRAM_HANDLE = '@chatcue.si';
+export const LINKEDIN_URL = 'https://www.linkedin.com/company/chatcue-si';
 // Kick and Twitch streamers can sign in here from a phone and start without the extension.
 export const PHONE_DASHBOARD_URL = 'https://chatcue.nikhilpansheriya8.workers.dev/dashboard';
 
